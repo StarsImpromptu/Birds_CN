@@ -1,10 +1,10 @@
 # Birds_CN
 
-This is the GitHub Repo created to store a fanfiction work, originally published on Archive of Our Own in English under the title "Birds Cannot Choose Their Sky", by StarsImpromptu. [//TODO: link pending due to AO3 Outage.](https://www.otwstatus.org/)
+This is the GitHub Repo created to store a fanfiction work, originally published on Archive of Our Own in English under the title "Birds Cannot Choose Their Sky", by StarsImpromptu. [Linked Here]([https://www.otwstatus.org/](https://archiveofourown.org/works/79234371/chapters/207894141))
 
 This repo stores markdown files of the translation to Simplified Chinese, published on Lofter. 
 
-本 GitHub 仓库用于存放一部同人小说。该作品原作者为 StarsImpromptu，最初以英文在 Archive of Our Own (AO3) ​​平台上发布，标题为《Birds Cannot Choose Their Sky》。[//TODO: 因 AO3 平台目前无法访问，链接暂缺。](https://www.otwstatus.org/)
+本 GitHub 仓库用于存放一部同人小说。该作品原作者为 StarsImpromptu，最初以英文在 Archive of Our Own (AO3) ​​平台上发布，标题为《Birds Cannot Choose Their Sky》。[链接]([https://www.otwstatus.org/](https://archiveofourown.org/works/79234371/chapters/207894141))
 
 本仓库收录该作品的简体中文译本（Markdown 格式），这些译文此前已发布于 Lofter 平台。
 
